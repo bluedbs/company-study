@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 352" role="img" aria-labelledby="title desc">
+<title id="title">IREN 월말 지표</title>
+<desc id="desc">AI 클라우드 매출 · 백만 달러 FY26 Q4 70.5, FY27 Q1 200. 2026-11-30 14.89 USD</desc>
+<rect width="780" height="352" rx="16" fill="#f3f7f8"/>
+<g font-family="system-ui, Malgun Gothic, sans-serif">
+<text x="32" y="42" font-size="24" fill="#153f50" font-weight="700">IREN</text>
+<text x="590" y="40" font-size="15" fill="#173345" font-weight="500">2026.11.30  /  IREN</text>
+<text x="32" y="87" font-size="15" fill="#173345" font-weight="500">FY27 Q1 클라우드 매출</text>
+<text x="32" y="124" font-size="28" fill="#12625e" font-weight="700">2억 달러</text>
+<text x="311" y="87" font-size="15" fill="#173345" font-weight="500">분기 말 매출 백로그</text>
+<text x="311" y="124" font-size="28" fill="#12625e" font-weight="700">203억 달러</text>
+<text x="575" y="87" font-size="15" fill="#173345" font-weight="500">월말 종가 · USD</text>
+<text x="575" y="124" font-size="28" fill="#12625e" font-weight="700">14.89</text>
+<path d="M32 148H748" stroke="#becdd1"/>
+<text x="32" y="185" font-size="17" fill="#173345" font-weight="500">거래일별 종가 · USD</text>
+<text x="278" y="185" font-size="16" fill="#173345" font-weight="500">-32.4%</text>
+<text x="32" y="213" font-size="12" fill="#173345" font-weight="500">최고 24.46   /   최저 11.82</text>
+<polyline fill="none" stroke="#147871" stroke-width="3" points="52.0,236.9 68.3,223.0 84.6,238.7 100.9,259.6 117.3,239.1 133.6,240.4 149.9,249.9 166.2,243.6 182.5,251.4 198.8,258.8 215.2,269.0 231.5,272.3 247.8,275.5 264.1,280.2 280.4,295.0 296.7,278.9 313.1,288.6 329.4,289.1 345.7,284.8 362.0,277.5"/>
+<text x="46" y="326" font-size="13" fill="#173345" font-weight="500">11-02</text>
+<text x="321" y="326" font-size="13" fill="#173345" font-weight="500">11-30</text>
+<text x="414" y="185" font-size="17" fill="#173345" font-weight="500">AI 클라우드 매출 · 백만 달러</text>
+<text x="414" y="227" font-size="14" fill="#173345" font-weight="500">FY26 Q4     70.5</text>
+<rect x="414" y="234" width="111.0" height="12" rx="3" fill="#94abae"/>
+<text x="414" y="282" font-size="14" fill="#173345" font-weight="500">FY27 Q1     200</text>
+<rect x="414" y="289" width="315.0" height="12" rx="3" fill="#16786f"/>
+</g>
+</svg>

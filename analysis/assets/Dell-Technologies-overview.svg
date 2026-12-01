@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 352" role="img" aria-labelledby="title desc">
+<title id="title">Dell Technologies 월말 지표</title>
+<desc id="desc">매출 · 억 달러 FY27 Q2 469.7, FY27 Q3 549.4. 2026-11-30 328.40 USD</desc>
+<rect width="780" height="352" rx="16" fill="#f3f7f8"/>
+<g font-family="system-ui, Malgun Gothic, sans-serif">
+<text x="32" y="42" font-size="24" fill="#153f50" font-weight="700">Dell Technologies</text>
+<text x="590" y="40" font-size="15" fill="#173345" font-weight="500">2026.11.30  /  DELL</text>
+<text x="32" y="87" font-size="15" fill="#173345" font-weight="500">FY27 Q3 매출</text>
+<text x="32" y="124" font-size="28" fill="#12625e" font-weight="700">549.4억 달러</text>
+<text x="311" y="87" font-size="15" fill="#173345" font-weight="500">GAAP 영업이익률</text>
+<text x="311" y="124" font-size="28" fill="#12625e" font-weight="700">13.5%</text>
+<text x="575" y="87" font-size="15" fill="#173345" font-weight="500">월말 종가 · USD</text>
+<text x="575" y="124" font-size="28" fill="#12625e" font-weight="700">328.40</text>
+<path d="M32 148H748" stroke="#becdd1"/>
+<text x="32" y="185" font-size="17" fill="#173345" font-weight="500">거래일별 종가 · USD</text>
+<text x="278" y="185" font-size="16" fill="#173345" font-weight="500">-16.4%</text>
+<text x="32" y="213" font-size="12" fill="#173345" font-weight="500">최고 408.40   /   최저 278.02</text>
+<polyline fill="none" stroke="#147871" stroke-width="3" points="52.0,231.6 68.3,223.0 84.6,242.9 100.9,273.5 117.3,267.1 133.6,257.3 149.9,263.9 166.2,242.2 182.5,243.6 198.8,258.3 215.2,271.5 231.5,270.3 247.8,275.6 264.1,275.9 280.4,295.0 296.7,263.6 313.1,285.5 329.4,284.5 345.7,273.5 362.0,267.2"/>
+<text x="46" y="326" font-size="13" fill="#173345" font-weight="500">11-02</text>
+<text x="321" y="326" font-size="13" fill="#173345" font-weight="500">11-30</text>
+<text x="414" y="185" font-size="17" fill="#173345" font-weight="500">매출 · 억 달러</text>
+<text x="414" y="227" font-size="14" fill="#173345" font-weight="500">FY27 Q2     469.7</text>
+<rect x="414" y="234" width="269.3" height="12" rx="3" fill="#94abae"/>
+<text x="414" y="282" font-size="14" fill="#173345" font-weight="500">FY27 Q3     549.4</text>
+<rect x="414" y="289" width="315.0" height="12" rx="3" fill="#16786f"/>
+</g>
+</svg>

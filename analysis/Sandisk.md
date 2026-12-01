@@ -1,4 +1,25 @@
-# Sandisk (2026.11.28)
+# Sandisk (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Sandisk 핵심 지표와 매출 · 억 달러 비교](./assets/Sandisk-overview.svg)
+
+11월 30일 SNDK 종가는 89.83 USD였습니다. 11월 2일 종가 대비 -33.2%입니다. 11월 주가는 8대 1 주식분할을 반영한 주당 가격으로 비교했습니다. 영업 성과의 기준은 FY27 1분기 매출총이익률 85.0%입니다. 다음 분기에는 NAND 판매단가와 출하량을 분리해 마진 변화를 읽어야 합니다.
+
+[사업 자료](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/SNDK/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["NAND 생산"] --> B["고객 납품과 가격 확정"] --> C["매출과 매출총이익"]
+    B -.-> R["NAND 가격과 고객 인도 일정"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.28입니다.
+
+---
+
 
 Sandisk(Nasdaq: SNDK)는 FY2027 1분기에 매출 110.31억 달러와 매출총이익률 85.0%를 기록했습니다. 실적 발표일인 10월 29일에서 11월 25일까지 주가는 분할 조정 기준 55.7% 하락했습니다. 이 글에서는 장기 공급계약이 어느 정도의 매출을 뒷받침하는지, NAND 가격이 내려갈 때 어떤 이익이 남는지 살펴봅니다.
 

@@ -1,4 +1,25 @@
-# SpaceX (2026.11.28)
+# SpaceX (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![SpaceX 핵심 지표와 매출 · 억 달러 비교](./assets/SpaceX-overview.svg)
+
+11월 30일 SPCX 종가는 137.92 USD였습니다. 11월 2일 종가 대비 +1.1%입니다. 11월 30일 Reuters는 Bloomberg를 인용해 SpaceX가 텍사스 AI 데이터센터에 Bloom 연료전지를 사용할 계획이라고 보도했습니다. 전력 조달 수단에 관한 2차 보도로, 확정 계약 금액이나 가동 매출은 반영하지 않았습니다.
+
+[사업 자료](https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/SPCX/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["Starlink 서비스 매출"] --> B["투자 재원 확보"] --> C["Starship 및 AI 인프라 투자"]
+    B -.-> R["데이터센터 전력과 투자 부담"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.28입니다.
+
+---
+
 
 상장 첫날 \$160을 넘었던 주식이 두 달 만에 \$104까지 빠졌다가, 지금은 공모가 \$135 근처를 오갑니다. 그런데 같은 기간 이 회사의 분기 매출은 \$78억에서 \$146억으로 거의 두 배가 되었고, 처음으로 큰 순이익도 냈습니다.
 
