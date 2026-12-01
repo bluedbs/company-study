@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 352" role="img" aria-labelledby="title desc">
+<title id="title">Anthropic 월말 지표</title>
+<desc id="desc">매출 · 억 달러 2026 Q2 115.55, 2026 Q3 169.56. 2026-11-30 106.45 USD</desc>
+<rect width="780" height="352" rx="16" fill="#f3f7f8"/>
+<g font-family="system-ui, Malgun Gothic, sans-serif">
+<text x="32" y="42" font-size="24" fill="#153f50" font-weight="700">Anthropic</text>
+<text x="590" y="40" font-size="15" fill="#173345" font-weight="500">2026.11.30  /  ANT</text>
+<text x="32" y="87" font-size="15" fill="#173345" font-weight="500">Q3 매출</text>
+<text x="32" y="124" font-size="28" fill="#12625e" font-weight="700">170억 달러</text>
+<text x="311" y="87" font-size="15" fill="#173345" font-weight="500">Q3 영업손실</text>
+<text x="311" y="124" font-size="28" fill="#12625e" font-weight="700">5.67억 달러</text>
+<text x="575" y="87" font-size="15" fill="#173345" font-weight="500">월말 종가 · USD</text>
+<text x="575" y="124" font-size="28" fill="#12625e" font-weight="700">106.45</text>
+<path d="M32 148H748" stroke="#becdd1"/>
+<text x="32" y="185" font-size="17" fill="#173345" font-weight="500">거래일별 종가 · USD</text>
+<text x="278" y="185" font-size="16" fill="#173345" font-weight="500">+9.6%</text>
+<text x="32" y="213" font-size="12" fill="#173345" font-weight="500">최고 106.45   /   최저 81.91</text>
+<polyline fill="none" stroke="#147871" stroke-width="3" points="52.0,250.2 103.7,274.5 155.3,278.2 207.0,295.0 258.7,292.4 310.3,265.7 362.0,223.0"/>
+<text x="46" y="326" font-size="13" fill="#173345" font-weight="500">11-19</text>
+<text x="321" y="326" font-size="13" fill="#173345" font-weight="500">11-30</text>
+<text x="414" y="185" font-size="17" fill="#173345" font-weight="500">매출 · 억 달러</text>
+<text x="414" y="227" font-size="14" fill="#173345" font-weight="500">2026 Q2     115.55</text>
+<rect x="414" y="234" width="214.7" height="12" rx="3" fill="#94abae"/>
+<text x="414" y="282" font-size="14" fill="#173345" font-weight="500">2026 Q3     169.56</text>
+<rect x="414" y="289" width="315.0" height="12" rx="3" fill="#16786f"/>
+</g>
+</svg>

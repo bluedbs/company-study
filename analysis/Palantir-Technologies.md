@@ -1,4 +1,25 @@
-# Palantir Technologies (2026.11.28)
+# Palantir Technologies (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Palantir Technologies 핵심 지표와 매출 · 억 달러 비교](./assets/Palantir-Technologies-overview.svg)
+
+11월 30일 PLTR 종가는 168.39 USD였습니다. 11월 2일 종가 대비 -5.6%입니다. 11월 27일 폴란드는 Palantir와 5년간 3억 달러 규모의 계약을 체결했습니다. 계약 총액과 분기 매출의 인식 시점이 다르므로, 해외 정부 매출의 증가 속도는 후속 실적에서 확인해야 합니다.
+
+[사업 자료](https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/PLTR/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["초기 소프트웨어 도입"] --> B["운영 업무로 적용 확대"] --> C["계약 확대 및 갱신"]
+    B -.-> R["수주 증가율과 매출 성장률의 격차"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.28입니다.
+
+---
+
 
 팔란티어(Nasdaq: PLTR)의 2026년 3분기 미국 민간 매출은 9.84억 달러로, 처음으로 미국 정부 매출 9.53억 달러를 넘어섰습니다. 11월 27일 종가 172.17달러에 투자자가 지불하는 가격은 올해 예상 매출의 약 49배입니다. 민간 고객이 도입 후 얼마나 더 쓰는지, 그 성장이 이 가격을 뒷받침하는지 살펴봅니다.
 

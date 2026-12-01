@@ -1,4 +1,25 @@
-# Dell Technologies (2026.11.25)
+# Dell Technologies (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Dell Technologies 핵심 지표와 매출 · 억 달러 비교](./assets/Dell-Technologies-overview.svg)
+
+11월 30일 DELL 종가는 328.40 USD였습니다. 11월 2일 종가 대비 -16.4%입니다. Dell은 Michelle Johnston Holthaus의 클라이언트 솔루션 그룹(CSG) 사장 합류를 발표했습니다. PC 사업은 최근 분기 영업이익률 5.5%를 기준으로 회복 여부를 추적할 수 있습니다.
+
+[사업 자료](https://www.dell.com/en-us/newsroom/) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/DELL/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["AI 서버 주문"] --> B["납품과 매출 인식"] --> C["재고 회수와 영업현금흐름"]
+    B -.-> R["재고 증가와 운전자본"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.25입니다.
+
+---
+
 
 9월 중순 \$588이던 주가가 두 달 만에 \$275까지, 절반 넘게 빠졌습니다. 그런데 같은 기간 이 회사의 AI 서버 백로그는 \$950억으로 사상 최대였고, 회사는 올해 매출 가이던스를 두 번이나 올렸습니다.
 

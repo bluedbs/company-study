@@ -6,15 +6,15 @@
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
 | IREN | 2026.12.01 | [analysis/IREN.md](analysis/IREN.md) |
-| Anthropic | 2026.11.28 | [analysis/Anthropic.md](analysis/Anthropic.md) |
-| Apple | 2026.11.28 | [analysis/Apple.md](analysis/Apple.md) |
-| Meta Platforms | 2026.11.28 | [analysis/Meta-Platforms.md](analysis/Meta-Platforms.md) |
-| Palantir Technologies | 2026.11.28 | [analysis/Palantir-Technologies.md](analysis/Palantir-Technologies.md) |
-| Sandisk | 2026.11.28 | [analysis/Sandisk.md](analysis/Sandisk.md) |
-| Sony | 2026.11.28 | [analysis/Sony.md](analysis/Sony.md) |
-| SpaceX | 2026.11.28 | [analysis/SpaceX.md](analysis/SpaceX.md) |
-| Dell Technologies | 2026.11.25 | [analysis/Dell-Technologies.md](analysis/Dell-Technologies.md) |
-| Micron Technology | 2026.11.23 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
-| Google | 2026.11.12 | [analysis/Google.md](analysis/Google.md) |
+| Anthropic | 2026.12.01 | [analysis/Anthropic.md](analysis/Anthropic.md) |
+| Apple | 2026.12.01 | [analysis/Apple.md](analysis/Apple.md) |
+| Meta Platforms | 2026.12.01 | [analysis/Meta-Platforms.md](analysis/Meta-Platforms.md) |
+| Palantir Technologies | 2026.12.01 | [analysis/Palantir-Technologies.md](analysis/Palantir-Technologies.md) |
+| Sandisk | 2026.12.01 | [analysis/Sandisk.md](analysis/Sandisk.md) |
+| Sony | 2026.12.01 | [analysis/Sony.md](analysis/Sony.md) |
+| SpaceX | 2026.12.01 | [analysis/SpaceX.md](analysis/SpaceX.md) |
+| Dell Technologies | 2026.12.01 | [analysis/Dell-Technologies.md](analysis/Dell-Technologies.md) |
+| Micron Technology | 2026.12.01 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
+| Google | 2026.12.01 | [analysis/Google.md](analysis/Google.md) |
 
 투자 권유가 아니며, 투자 판단의 책임은 본인에게 있다.

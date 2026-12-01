@@ -1,4 +1,25 @@
-# Meta Platforms (2026.11.28)
+# Meta Platforms (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Meta Platforms 핵심 지표와 매출 · 십억 달러 비교](./assets/Meta-Platforms-overview.svg)
+
+11월 30일 META 종가는 633.47 USD였습니다. 11월 2일 종가 대비 +4.4%입니다. 11월 30일 유럽연합 집행위원회는 Facebook·Instagram의 불법 콘텐츠 신고 및 이의제기 절차 개선을 발표했습니다. 유럽 사업에서는 광고 실적과 별도로 변경된 절차의 이행을 확인해야 합니다.
+
+[사업 자료](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2616/IP_26_2616_EN.pdf) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/META/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["추천 품질 개선"] --> B["광고 노출과 단가"] --> C["광고 매출"]
+    B -.-> R["인프라 투자와 잉여현금흐름"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.28입니다.
+
+---
+
 
 Meta는 3분기 광고 매출을 26% 늘렸지만 잉여현금흐름은 21.2억 달러 적자였습니다. 11월 27일 미국 정규장 종가 628.96달러에서 주주가 살펴볼 문제는 광고의 성장 속도로 AI 인프라 투자비를 얼마나 충당할 수 있느냐입니다.
 

@@ -1,4 +1,25 @@
-# Micron Technology (2026.11.23)
+# Micron Technology (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Micron Technology 핵심 지표와 매출 · 억 달러 비교](./assets/Micron-Technology-overview.svg)
+
+11월 30일 MU 종가는 690.46 USD였습니다. 11월 2일 종가 대비 -17.2%입니다. Micron IR이 공지한 FY27 1분기 실적 발표일은 12월 17일입니다. 직전 분기의 높은 매출총이익률이 유지되는지, HBM 출하 증가가 실제 매출로 얼마나 이어지는지 확인할 시점입니다.
+
+[사업 자료](https://investors.micron.com/overview/) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/MU/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["HBM 공급능력"] --> B["장기 계약과 출하"] --> C["메모리 매출과 마진"]
+    B -.-> R["메모리 가격과 공급 확대"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.23입니다.
+
+---
+
 
 회사 역사상 최고의 한 해를 막 끝낸 회사의 주가가, 6월 고점 \$1,213에서 다섯 달 만에 \$700대로 내려왔습니다. 같은 기간 Micron의 분기 매출은 1년 전 \$113억에서 \$542억으로 다섯 배 가까이 늘었고, 매출총이익률은 87%입니다.
 

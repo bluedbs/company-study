@@ -1,4 +1,25 @@
-# Anthropic (2026.11.28)
+# Anthropic (2026.12.01)
+
+## 11월 말 사업·시장 점검
+
+![Anthropic 핵심 지표와 매출 · 억 달러 비교](./assets/Anthropic-overview.svg)
+
+11월 30일 ANT 종가는 106.45 USD였습니다. 11월 19일 종가 대비 +9.6%입니다. 11월 30일 경영진은 새 첨단 모델을 후속 모델 개발에 투입하기 전 14일을 기다리는 방침을 설명했습니다. 다음 출시 일정을 평가할 때 이 대기 기간과 학습 비용을 함께 봐야 합니다.
+
+[사업 자료](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/) · [일별 종가 · Yahoo Finance](https://finance.yahoo.com/quote/ANT/history/)
+
+**사업 흐름과 점검할 위험**
+
+~~~mermaid
+flowchart LR
+    A["모델 훈련"] --> B["Claude API와 구독"] --> C["컴퓨트 비용 차감 후 이익"]
+    B -.-> R["컴퓨트 약정과 현금 지출"]
+~~~
+
+아래 분석의 작성 기준일은 2026.11.28입니다.
+
+---
+
 
 2026년 11월 19일 Anthropic은 공모가 \$83에 \$813억을 조달하며 역사상 최대 IPO로 나스닥에 상장했고, 첫 거래는 \$111.50(+34%)에 체결됐습니다. 그런데 같은 날 종가는 \$97.17로 시초가보다 13% 낮았고, 3분기 매출 \$170억(전년 대비 +1,127%)을 낸 직후 분기에는 영업손실 \$5.67억으로 돌아섰습니다. Claude를 만드는 이 회사를, 나중에 다시 꺼내 볼 수 있도록 정리해 둡니다.
 
