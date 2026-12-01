@@ -5,6 +5,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| IREN | 2026.12.01 | [analysis/IREN.md](analysis/IREN.md) |
 | Anthropic | 2026.11.28 | [analysis/Anthropic.md](analysis/Anthropic.md) |
 | Apple | 2026.11.28 | [analysis/Apple.md](analysis/Apple.md) |
 | Meta Platforms | 2026.11.28 | [analysis/Meta-Platforms.md](analysis/Meta-Platforms.md) |
@@ -15,6 +16,5 @@
 | Dell Technologies | 2026.11.25 | [analysis/Dell-Technologies.md](analysis/Dell-Technologies.md) |
 | Micron Technology | 2026.11.23 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
 | Google | 2026.11.12 | [analysis/Google.md](analysis/Google.md) |
-| IREN | 2026.11.12 | [analysis/IREN.md](analysis/IREN.md) |
 
 투자 권유가 아니며, 투자 판단의 책임은 본인에게 있다.
