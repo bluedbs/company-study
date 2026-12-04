@@ -1,6 +1,10 @@
 # company-study
 기업 분석 연구 전망
 
+[기업 분석 노트 열기](https://bluedbs.github.io/company-study/)
+
+`main`에 반영된 `analysis/`의 Markdown과 이미지를 GitHub Pages에 자동 배포한다. 목록은 문서 제목과 갱신일에서 생성하며, 본문은 열람 시 원본 Markdown을 읽어 표시한다.
+
 공부용 기업 분석 노트. 각 문서는 `analysis/` 아래 기업별 Markdown 파일 하나로 관리하고, 실적 발표 후 갱신은 같은 파일에 🆕 섹션으로 추가한다. 제목 날짜는 마지막 갱신일이다.
 
 | 기업 | 최종 갱신 | 문서 |
