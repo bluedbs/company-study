@@ -5,6 +5,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| Datadog | 2026.12.05 | [analysis/Datadog.md](analysis/Datadog.md) |
 | IREN | 2026.12.01 | [analysis/IREN.md](analysis/IREN.md) |
 | Anthropic | 2026.12.01 | [analysis/Anthropic.md](analysis/Anthropic.md) |
 | Apple | 2026.12.01 | [analysis/Apple.md](analysis/Apple.md) |
