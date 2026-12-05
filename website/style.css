@@ -10,8 +10,9 @@ header{border-bottom:1px solid var(--line)}
 .brand{font:bold 1.3rem var(--serif);color:var(--text)}.brand span{background:var(--accent);color:var(--bg);padding:3px 7px;margin-right:5px}
 nav,small,.date{font-size:.84rem;color:var(--muted)}
 main{padding:clamp(28px,6vw,68px) 0 64px}
-h1{margin:0;font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.065em;line-height:1.2}h1 span,#count{color:var(--accent)}
+h1{margin:0;font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.065em;line-height:1.2}#count{color:var(--accent)}
 .intro{margin:12px 0 24px;color:var(--muted)}input{width:min(100%,28rem);font:inherit;border:1px solid var(--line);border-radius:6px;padding:10px 14px;background:var(--paper);color:inherit}
+#sort{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--text);font:inherit}
 .listhead{margin-top:34px;padding-bottom:10px;border-bottom:2px solid var(--text)}#count{margin-left:5px}
 .row{padding:15px 3px;border-bottom:1px solid var(--line);color:var(--text)}.row:hover{background:var(--box)}.name{font:bold clamp(1.15rem,3vw,1.5rem) var(--serif)}.date{margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
 nav a{padding:8px 0}#outline{margin:15px 0 28px;background:var(--box);padding:10px 16px;border-radius:5px}summary{cursor:pointer;font-weight:650}#sections a{display:block;padding:5px 0}
