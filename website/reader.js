@@ -21,6 +21,9 @@ function showList(reports) {
   const render = () => {
     const search = el('#search').value.trim().toLowerCase();
     const matches = reports.filter(report => report.name.toLowerCase().includes(search));
+    if (el('#sort').value === 'name') {
+      matches.sort((a, b) => a.name.localeCompare(b.name, 'ko'));
+    }
     el('#count').textContent = matches.length;
     el('#reports').replaceChildren(...matches.map(({file, name, date}) => {
       const row = node('a', '', 'row');
@@ -32,6 +35,7 @@ function showList(reports) {
     }));
     status.textContent = matches.length ? '' : '검색 결과가 없다.';
   };
+  el('#sort').addEventListener('change', render);
   el('#search').addEventListener('input', render);
   render();
 }

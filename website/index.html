@@ -4,10 +4,12 @@
 <link rel="stylesheet" href="./style.css"><script type="module" src="./reader.js"></script>
 </head><body>
 <header><div class="bar"><a class="brand" href="./"><span aria-hidden="true">▥</span> Company Study</a><a href="https://github.com/bluedbs/company-study">GitHub ↗</a></div></header>
-<main><section id="library"><h1>기업 분석 노트<span>.</span></h1>
+<main><section id="library">
 <p class="intro">기업별 실적과 사업 전망을 기록한 리서치 노트</p>
 <input type="search" id="search" placeholder="기업명 검색" aria-label="기업명 검색">
-<div class="listhead"><strong>분석 문서 <span id="count"></span></strong><small>최근 갱신순</small></div><div id="reports"></div></section>
+<div class="listhead"><strong>분석 문서 <span id="count"></span></strong><select id="sort" aria-label="문서 정렬">
+<option value="updated">최근 갱신순</option><option value="name">이름순</option>
+</select></div><div id="reports"></div></section>
 <section id="reader" hidden><nav><a href="./">← 문서 목록</a><a id="source">Markdown 원본 ↗</a></nav>
 <details id="outline"><summary>문서 목차</summary><div id="sections"></div></details><article></article></section>
 <p id="status" role="status">문서 목록을 불러오는 중…</p>
