@@ -9,6 +9,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| Netflix | 2026.12.09 | [analysis/Netflix.md](analysis/Netflix.md) |
 | Datadog | 2026.12.05 | [analysis/Datadog.md](analysis/Datadog.md) |
 | IREN | 2026.12.01 | [analysis/IREN.md](analysis/IREN.md) |
 | Anthropic | 2026.12.01 | [analysis/Anthropic.md](analysis/Anthropic.md) |
