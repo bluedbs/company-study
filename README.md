@@ -9,6 +9,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| Cloudflare | 2026.12.17 | [analysis/Cloudflare.md](analysis/Cloudflare.md) |
 | Oracle | 2026.12.16 | [analysis/Oracle.md](analysis/Oracle.md) |
 | Netflix | 2026.12.09 | [analysis/Netflix.md](analysis/Netflix.md) |
 | Datadog | 2026.12.05 | [analysis/Datadog.md](analysis/Datadog.md) |
