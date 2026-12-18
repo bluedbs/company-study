@@ -9,6 +9,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| Micron Technology | 2026.12.18 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
 | Cloudflare | 2026.12.17 | [analysis/Cloudflare.md](analysis/Cloudflare.md) |
 | Oracle | 2026.12.16 | [analysis/Oracle.md](analysis/Oracle.md) |
 | Netflix | 2026.12.09 | [analysis/Netflix.md](analysis/Netflix.md) |
@@ -22,7 +23,6 @@
 | Sony | 2026.12.01 | [analysis/Sony.md](analysis/Sony.md) |
 | SpaceX | 2026.12.01 | [analysis/SpaceX.md](analysis/SpaceX.md) |
 | Dell Technologies | 2026.12.01 | [analysis/Dell-Technologies.md](analysis/Dell-Technologies.md) |
-| Micron Technology | 2026.12.01 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
 | Google | 2026.12.01 | [analysis/Google.md](analysis/Google.md) |
 
 투자 권유가 아니며, 투자 판단의 책임은 본인에게 있다.
