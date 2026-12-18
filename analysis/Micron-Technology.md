@@ -1,6 +1,6 @@
-# Micron Technology (2026.12.01)
+# Micron Technology (2026.12.18)
 
-## 11월 말 사업·시장 점검
+## 11월 말 사업·시장 점검 (당시 기록)
 
 ![Micron Technology 핵심 지표와 매출 · 억 달러 비교](./assets/Micron-Technology-overview.svg)
 
@@ -27,7 +27,60 @@ flowchart LR
 
 > 🎯 <b>핵심 한 줄:</b> Micron은 AI 데이터센터용 DRAM·HBM·SSD 수요로 FY26 매출 \$1,332억(전년의 3.5배)을 기록했고, FY27 1분기 매출 \$615억을 안내했습니다. 그런데도 주가는 <b>"메모리 가격 정점" 우려와 AI 하드웨어 매도</b>로 고점 대비 약 -40%입니다. <b>12월 말 FY27 1분기 실적과 장기계약(SCA)의 가격 방어력</b>이 핵심 변수입니다.
 
-> 📐 <b>읽는 순서:</b> ① 어떤 회사인가 → ② 무엇으로 돈을 버나 → ③ 숫자로 보기 → ④ 누구와 계약했나 → ⑤ 향후 계획 → ⑥ 주가와 밸류에이션 → ⑦ 강세 논리 → ⑧ 약세 논리 → ⑨ 체크포인트 → 나의 대응
+> 📐 <b>읽는 순서:</b> 🆕 FY27 1분기 업데이트 → 아래 2026.11.23 원 분석(① 어떤 회사인가 → ② 무엇으로 돈을 버나 → ③ 숫자로 보기 → ④ 누구와 계약했나 → ⑤ 향후 계획 → ⑥ 주가와 밸류에이션 → ⑦ 강세 논리 → ⑧ 약세 논리 → ⑨ 체크포인트 → 나의 대응)
+
+---
+
+## 🆕 FY27 1분기 실적 업데이트 (2026.12.17 미국 발표, 2026.12.18 KST 반영)
+
+### U-1. 핵심 한 줄
+
+> 🎯 <b>핵심 한 줄:</b> 매출은 전분기보다 17.3% 늘어 기존 가이던스 상단을 6억 1,300만 달러 웃돌았습니다. 비GAAP 매출총이익률은 87.0%로 전분기와 같았습니다.
+
+### U-2. 실적 및 가이던스 비교
+
+| 구분 | 매출(십억 USD) | GAAP 매출총이익률 | 비GAAP 매출총이익률 | 희석 EPS: GAAP / 비GAAP(USD) |
+| --- | ---: | ---: | ---: | ---: |
+| FY26 Q4 실적 | 54.229 | 86.8% | 87.0% | 32.87 / 33.34 |
+| FY27 Q1 기존 가이던스 | 61.5 ± 1.5 | 약 85.95% | 약 86.25% | 37.84 ± 1.00 / 38.15 ± 1.00 |
+| FY27 Q1 실적 | 63.613 | 86.7% | 87.0% | 41.19 / 39.93 |
+| FY27 Q2 가이던스 | 68.0 ± 1.5 | 약 87% | 약 87% | 43.15 ± 1.00 / 43.50 ± 1.00 |
+
+Q1 매출과 희석 EPS는 가이던스 상단을 넘었습니다. 공시 표시값 기준 매출총이익률은 전분기 대비 GAAP 0.1%p 하락, 비GAAP 보합이었고 두 기준 모두 기존 가이던스를 약 0.75%p 웃돌았습니다. FY27 Q1부터 비GAAP에서 지분투자 손익을 제외합니다. 표의 FY26 Q4 비GAAP EPS 33.34달러는 재산정 수치이며, 아래 원 분석의 33.42달러는 당시 발표값입니다.
+
+~~~mermaid
+xychart-beta
+    title "분기 매출 비교 (십억 USD)"
+    x-axis ["Q4 실적", "Q1 전망", "Q1 실적", "Q2 전망"]
+    y-axis "십억 USD" 0 --> 75
+    bar [54.229, 61.5, 63.613, 68.0]
+~~~
+
+전망 막대는 가이던스 중간값입니다. Q1 전망 범위는 600억~630억 달러, Q2 전망 범위는 665억~695억 달러입니다.
+
+### U-3. 부문별 실적
+
+| 부문 | FY26 Q4 매출(백만 USD) | FY27 Q1 매출(백만 USD) | Q1 매출총이익률 |
+| --- | ---: | ---: | ---: |
+| Cloud Memory | 16,283 | 20,909 | 83% |
+| Core Data Center | 18,002 | 20,892 | 90% |
+| Mobile and Client | 13,114 | 13,485 | 90% |
+| Automotive and Embedded | 6,824 | 8,323 | 85% |
+
+Cloud Memory의 매출 증가액(46억 2,600만 달러)이 네 부문 중 가장 컸습니다. 부문 매출을 HBM 단독 매출로 해석할 수는 없습니다.
+
+### U-4. 다음 분기와 현금흐름
+
+Q2 매출 가이던스 중간값은 Q1 실제 매출보다 약 6.9% 높습니다. Q1 영업현금흐름은 482억 5,000만 달러, 순설비투자는 117억 3,000만 달러, 조정 잉여현금흐름은 365억 2,000만 달러였습니다. 분기 말 현금·시장성 채무증권 투자·제한 현금의 합계는 1,191억 5,000만 달러로, 순현금과는 다른 지표입니다.
+
+### U-5. HBM 공급과 다음 확인 지점
+
+- 회사는 달력연도 2027년 HBM 물량의 판매 계약이 완료됐고 가격과 물량이 확정됐다고 밝혔습니다. HBM4 비트 출하량은 2027년 초 HBM3E를 넘어설 것으로 예상하며, HBM4E는 복수 고객에게 샘플을 제공하기 시작했습니다.
+- NVIDIA와 맞춤형 HBM4E(NVHBM)를 개발 중입니다. 협업 발표는 Rubin 공급 점유율을 확인해 주지 않으며, HBM 단독 분기 매출도 이 자료에서 확인되지 않습니다.
+- 뉴욕주 Marcy HBM 첨단 패키징에 250억 달러를 투자해 2031년부터 생산을 지원할 계획입니다. 신규 시설이 가동되기 전인 2028년부터 기존 시설 일부 임차로 패키징 역량을 확보할 예정입니다.
+- 다음 분기에는 출하량 증가가 매출로 얼마나 이어지는지, 87% 안팎의 마진이 유지되는지 확인합니다. 발표 후 주가 반응과 시장 컨센서스는 이 업데이트의 비교에 포함하지 않았습니다.
+
+📰 참고: [Q1 실적 및 Q2 가이던스(SEC)](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm) · [Q4 실적 및 당시 Q1 가이던스(Micron IR)](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) · [실적 콜 발표문](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf) · [Marcy 투자 발표](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx)
 
 ---
 
@@ -248,7 +301,7 @@ MCBU 매출은 전사에서 나머지 3개 사업부를 뺀 값입니다(제 산
 | 시점 | 이벤트 | 체크 포인트 |
 | --- | --- | --- |
 | 2026-11-24 | Dell 실적 | 메모리 원가·AI 서버 수요 |
-| 2026-12 말(예상) | FY27 1분기 실적 | 매출 \$615억·EPS \$38.15 달성, 마진 저점 확인 |
+| 2026-12-17 미국 | FY27 1분기 실적 발표 완료 | 매출·마진 및 FY27 Q2 전망은 상단 업데이트 참고 |
 | 2027 | 경쟁사(SK hynix·Samsung) 실적·증설 | 공급 증가 속도 |
 | 2027년 중반 | 아이다호 ID1 첫 DRAM 웨이퍼 | 공급 증가 시작 |
 | 2028년 말 | 아이다호 ID2 첫 웨이퍼 |  |
@@ -301,13 +354,20 @@ Micron을 공부하면서 든 생각은, 이 회사가 지금 겪는 것이 "실
 
 > 메모리는 늘 꺾였습니다. 이번에는 계약서가 그 법칙을 바꿀 수 있을지 지켜볼 차례입니다.
 
-> ⚠️ 본 글은 2026-11-23 KST까지 공개된 Micron 공시·IR 자료와 언론 보도를 바탕으로 했습니다(Research가 아닌 일반 웹 검색으로 작성). 주가·컨센서스·HBM4 점유율·SCA 장기 주문 \$1,500억·Apple/NVIDIA 현금 비교는 2차 보도이고, HBM4 단독 공급설과 점유율 0% 소문은 상충하는 미확인 보도입니다. 1978\~2023년 연혁 일부는 일반 공개정보이며, PER 등 배수는 개인 산술입니다. 내부자 거래·주식보상은 확인하지 못했고, 보유 수량·평단도 확인하지 않았습니다. <b>투자 권유가 아니며, 투자 판단의 책임은 본인에게 있습니다.</b>
+> ⚠️ 상단 FY27 1분기 업데이트를 제외한 원 분석은 2026-11-23 KST까지 공개된 Micron 공시·IR 자료와 언론 보도를 바탕으로 했습니다(Research가 아닌 일반 웹 검색으로 작성). 주가·컨센서스·HBM4 점유율·SCA 장기 주문 \$1,500억·Apple/NVIDIA 현금 비교는 2차 보도이고, HBM4 단독 공급설과 점유율 0% 소문은 상충하는 미확인 보도입니다. 1978\~2023년 연혁 일부는 일반 공개정보이며, PER 등 배수는 개인 산술입니다. 내부자 거래·주식보상은 확인하지 못했고, 보유 수량·평단도 확인하지 않았습니다. <b>투자 권유가 아니며, 투자 판단의 책임은 본인에게 있습니다.</b>
 
 #Micron #MU #마이크론 #HBM #DRAM #메모리반도체 #AI인프라 #미국주식 #기업분석
 
 ---
 
 ## 📎 출처 링크 모음
+
+<details>
+<summary>🆕 FY27 1분기 실적 업데이트</summary>
+
+[Q1 실적 및 Q2 가이던스(SEC)](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm) · [Q4 실적 및 당시 Q1 가이던스(Micron IR)](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) · [실적 콜 발표문](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf) · [Marcy 투자 발표](https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx)
+
+</details>
 
 <details>
 <summary>1. 기업 연혁</summary>
