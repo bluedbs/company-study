@@ -9,6 +9,7 @@
 
 | 기업 | 최종 갱신 | 문서 |
 | --- | --- | --- |
+| 한화에어로스페이스 | 2026.12.21 | [analysis/Hanwha-Aerospace.md](analysis/Hanwha-Aerospace.md) |
 | Micron Technology | 2026.12.18 | [analysis/Micron-Technology.md](analysis/Micron-Technology.md) |
 | Cloudflare | 2026.12.17 | [analysis/Cloudflare.md](analysis/Cloudflare.md) |
 | Oracle | 2026.12.16 | [analysis/Oracle.md](analysis/Oracle.md) |
